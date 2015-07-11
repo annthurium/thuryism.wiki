@@ -2,6 +2,8 @@ Welcome to Thuryism wiki. This is where we will track some basic text-based thin
 
 ## Things for Website
 
-Sticky Nav
+Sticky Nav 
+
 Responsive
+
 Clean design; grayscale with pops of color
